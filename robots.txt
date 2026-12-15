@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parentailoll.github.io/sitemap.xml
